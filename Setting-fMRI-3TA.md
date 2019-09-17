@@ -51,7 +51,7 @@ The image above shows a simplified layout to give you a better sense of how the 
 
 
 2. **Microphone**: The microphone is connected through a hole in the wall that connects to the FOMRI box. The FOMRI (is assumed to do the noise-cancelling(?)) can actually play the noise-cancelled sound as the person speaks into the microphone. [(Read More)](https://github.com/vucml/cdcatmr/wiki/Setting-fMRI#FOMRI-III) In the rear of FOMRI, there are two white USB cables connecting to the Windows PC, which runs the OptiMRI software. The top USB enables the 'MAIN/REF' option in the OptiMRI, and the bottom USB enables the 'DSP/TTL' option. Then, we use the Windows PC to trigger when to record using the OptiMRI software.<br>
-![](https://github.com/jeon11/wiki-for-fmri-setup/blob/master/img/)
+![](https://github.com/jeon11/wiki-for-fmri-setup/blob/master/img/fomri_rear.jpg)
 Picture above shows the rear part of the FOMRI box. The left side shows all the inputs like TTL, Main/REF. The two white USBS connect to the Windows PC.
 
 
