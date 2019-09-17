@@ -83,7 +83,7 @@ The touch screen is used to manage what to display on the Experimenter Monitors 
 
 ## Software OptiMRI Setup
 First, login to the Windows computer using VU credentials. Open OptiMRI 3.2 software (possibly in the desktop directory). An ideal interface is displayed below:
-![](https://github.com/vucml/cdcatmr/blob/master/img/optimri_settings.png)
+![](https://github.com/jeon11/wiki-for-fmri-setup/tree/master/img/optimri_settings.png)
 - The **Rec - press for start** button starts the recording, but we use 'auto' function so that the software starts auto recording when the TTL pulses start coming in from the scanner. 
 - Make sure the top and bottom dropdown menus are both set to **Line In-N**. The N here depicts which USB port the Windows PC is connected to the FOMRI, so the number N does not matter as long as the dropdown menu is set to **Line In**. Other options in the dropdown menu are just built-in PC options, which are not for our scanner recording.
 - Make sure all four red radio buttons are turned on. It means they are turned on to be recorded. 
