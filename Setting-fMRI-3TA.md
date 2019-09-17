@@ -41,18 +41,17 @@ We will go over the main components that we need to setup for the experiment. Ke
 7. **Experimenter Laptop**: used for running the experiment code. Screen is displayed via the rear screen option
 
 ### Simple Layout
-![](https://github.com/jeon11/wiki-for-fmri-setup/tree/master/img/simplified_layout.jpg)
+![](https://github.com/jeon11/wiki-for-fmri-setup/blob/master/img/simplified_layout.jpg)
 The image above shows a simplified layout to give you a better sense of how the environment is. It is divided into two areas: scanner room and experimenter area. 
 
 1. **Button box to Experimenter Laptop**: This setup is pretty straightforward. There is a cable bundle tightly packed in a cable hose(?). Use the USB to connect to the laptop. It will now read in button box input as numbers. 
     - Left-hand white button box: 1, 2, 3, 4, 5 as inputs
     - Right-hand black button box: 6, 7, 8, 9, 0 as inputs (we use 7 for `True` and 8 for `False`)
-<details><summary>See cable bundle picture</summary>
-![](https://github.com/jeon11/wiki-for-fmri-setup/tree/master/img/cablebundle.jpg)
-</details>
+![Bundle of cables](https://github.com/jeon11/wiki-for-fmri-setup/blob/master/img/cablebundle.jpg)
+
 
 2. **Microphone**: The microphone is connected through a hole in the wall that connects to the FOMRI box. The FOMRI (is assumed to do the noise-cancelling(?)) can actually play the noise-cancelled sound as the person speaks into the microphone. [(Read More)](https://github.com/vucml/cdcatmr/wiki/Setting-fMRI#FOMRI-III) In the rear of FOMRI, there are two white USB cables connecting to the Windows PC, which runs the OptiMRI software. The top USB enables the 'MAIN/REF' option in the OptiMRI, and the bottom USB enables the 'DSP/TTL' option. Then, we use the Windows PC to trigger when to record using the OptiMRI software.<br>
-![](https://github.com/jeon11/wiki-for-fmri-setup/tree/master/img/fomri_rear.jpg)
+![](https://github.com/jeon11/wiki-for-fmri-setup/blob/master/img/)
 Picture above shows the rear part of the FOMRI box. The left side shows all the inputs like TTL, Main/REF. The two white USBS connect to the Windows PC.
 
 
@@ -61,12 +60,12 @@ This part will go over some setting up and highlighting some functions of key co
 
 ### FOMRI III+
 Make sure this box is turned on for use (power button is at the left rear side). Then it will light up in blue. This box is capable of noise-cancelling on live as the scanner is going and a participant is speaking to the microphone.
-![](https://github.com/jeon11/wiki-for-fmri-setup/tree/master/img/fomri.png)
+![](https://github.com/jeon11/wiki-for-fmri-setup/blob/master/img/fomri.png)
 There are two dials in the front side. The left dial controls the volume of the sound, and the right dial controls the degree of noise cancellation. 
 
 ### Video Source Screen
 The touch screen is used to manage what to display on the Experimenter Monitors 1 and 2, and the participant monitor placed at the rear of the scanner room. 
-![](https://github.com/jeon11/wiki-for-fmri-setup/tree/master/img/mriscreen.jpg)
+![](https://github.com/jeon11/wiki-for-fmri-setup/blob/master/img/mriscreen.jpg)
 
 - **Windows** opens Windows computer (for recording software)
 - **Aux/Laptop** opens your laptop screen (connected via VGA cable)
@@ -83,7 +82,7 @@ The touch screen is used to manage what to display on the Experimenter Monitors 
 
 ## Software OptiMRI Setup
 First, login to the Windows computer using VU credentials. Open OptiMRI 3.2 software (possibly in the desktop directory). An ideal interface is displayed below:
-![](https://github.com/jeon11/wiki-for-fmri-setup/tree/master/img/optimri_settings.png)
+![](https://github.com/jeon11/wiki-for-fmri-setup/blob/master/img/optimri_settings.png)
 - The **Rec - press for start** button starts the recording, but we use 'auto' function so that the software starts auto recording when the TTL pulses start coming in from the scanner. 
 - Make sure the top and bottom dropdown menus are both set to **Line In-N**. The N here depicts which USB port the Windows PC is connected to the FOMRI, so the number N does not matter as long as the dropdown menu is set to **Line In**. Other options in the dropdown menu are just built-in PC options, which are not for our scanner recording.
 - Make sure all four red radio buttons are turned on. It means they are turned on to be recorded. 
